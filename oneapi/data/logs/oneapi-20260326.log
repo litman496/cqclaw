@@ -1,0 +1,15 @@
+[INFO] 2026/03/26 - 06:04:45 | main.go:32 [main] One API v0.6.11-preview.7 started 
+[INFO] 2026/03/26 - 06:04:45 | model/main.go:103 [openSQLite] SQL_DSN not set, using SQLite as database 
+[INFO] 2026/03/26 - 06:04:45 | model/main.go:129 [InitDB] database migration started 
+[INFO] 2026/03/26 - 06:04:45 | model/main.go:134 [InitDB] database migrated 
+[INFO] 2026/03/26 - 06:04:45 | model/main.go:28 [CreateRootAccountIfNeed] no user exists, creating a root user for you: username is root, password is 123456 
+[INFO] 2026/03/26 - 06:04:45 | common/redis.go:20 [InitRedisClient] REDIS_CONN_STRING not set, Redis is not enabled 
+[INFO] 2026/03/26 - 06:04:45 | main.go:65 [main] using theme default 
+[INFO] 2026/03/26 - 06:04:45 | relay/adaptor/openai/token.go:23 [InitTokenEncoders] initializing token encoders 
+[INFO] 2026/03/26 - 06:04:47 | relay/adaptor/openai/token.go:49 [InitTokenEncoders] token encoders initialized 
+[INFO] 2026/03/26 - 06:04:47 | main.go:119 [main] server started on http://localhost:3000 
+[GIN] 2026/03/26 - 06:06:33 | 2026032606063321958176943033005 | 404 |      103.16µs |      172.20.0.1 |     GET /api/health
+[GIN] 2026/03/26 - 06:06:37 | 20260326060637440083321420084 | 404 |     189.762µs |      172.20.0.1 |     GET /api/health
+[GIN] 2026/03/26 - 06:06:40 | 2026032606064080648955401175442 | 404 |      73.442µs |      172.20.0.1 |     GET /api/health
+[GIN] 2026/03/26 - 06:06:44 | 2026032606064434821188630622154 | 200 |      64.192µs |      172.20.0.1 |     GET /api/status
+[GIN] 2026/03/26 - 06:06:52 | 202603260606524251545137441499 | 200 |      79.662µs |      172.20.0.1 |     GET /api/status
